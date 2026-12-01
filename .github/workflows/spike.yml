@@ -1,0 +1,7 @@
+name: spike
+on: workflow_dispatch
+jobs:
+  spike:
+    runs-on: hangar-spike-org
+    steps:
+      - run: echo "repo=$GITHUB_REPOSITORY runner=$RUNNER_NAME"
